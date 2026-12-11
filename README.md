@@ -39,10 +39,24 @@ Or drag a window against a screen edge: a bordered preview shows where it will s
 | right edge, or right part of top/bottom edge | right third | right half |
 | middle of top or bottom edge | center third (hold briefly: maximize) | maximize |
 
+## Screenshots
+
+<p align="center">
+  <img src="screenshots/welcome.png" width="49%" alt="Welcome screen">
+  <img src="screenshots/settings-displays.png" width="49%" alt="Displays settings: ultrawide detection per display">
+</p>
+<p align="center">
+  <img src="screenshots/settings-general.png" width="49%" alt="General settings">
+  <img src="screenshots/settings-shortcuts.png" width="49%" alt="Shortcut settings">
+</p>
+
 ## Features
 
 - Detects ultrawide screens automatically (width ≥ 2× height), or set thirds/halves per display
-- Drag windows to screen edges to snap them, with a preview of the target area
+- Drag windows to screen edges to snap them, with a preview of the target area; hold a window at
+  the middle of the top or bottom edge to maximize it
+- Warns when a shortcut clashes with macOS or another window manager (Magnet, Rectangle, …) and
+  lets you pick other keys right away
 - All shortcuts can be changed in Settings
 - Optional: press a shortcut again to cycle sizes (⅓ → ½ → ⅔)
 - Optional gaps between windows
