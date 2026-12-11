@@ -79,6 +79,14 @@ macOS's own *Drag windows to screen edges to tile* (System Settings → Desktop 
 WideSnap is signed and notarized by Apple. It collects no data and makes no network connections
 except checking this page for updates.
 
+## Uninstall
+
+1. Quit WideSnap (menu bar icon → Quit WideSnap).
+2. Move WideSnap from Applications to the Trash.
+3. Optional cleanup in System Settings:
+   - Privacy & Security → Accessibility: select WideSnap and click –.
+   - General → Login Items: remove WideSnap if it's still listed.
+
 ## Feedback
 
 Found a bug or have an idea? [Open an issue](https://github.com/matism/widesnap/issues).
