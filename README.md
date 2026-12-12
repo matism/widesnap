@@ -14,8 +14,7 @@
 </p>
 
 <p align="center">
-  <sub>Opens <code>WideSnap.dmg</code>: drag WideSnap into Applications and open it.<br>
-  The green “Code” button only downloads this page, not the app.</sub>
+  <sub>Opens <code>WideSnap.dmg</code>: drag WideSnap into Applications and open it.</sub>
 </p>
 
 ---
