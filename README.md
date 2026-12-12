@@ -10,8 +10,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/matism/widesnap/releases/latest/download/WideSnap.dmg"><b>⬇ Download WideSnap</b></a>
-  &nbsp;·&nbsp; macOS 14 Sonoma or later &nbsp;·&nbsp; free
+  <a href="https://github.com/matism/widesnap/releases/latest/download/WideSnap.dmg"><img src="download.svg" width="300" alt="Download WideSnap for macOS"></a>
+</p>
+
+<p align="center">
+  <sub>Opens <code>WideSnap.dmg</code>: drag WideSnap into Applications and open it.<br>
+  The green “Code” button only downloads this page, not the app.</sub>
 </p>
 
 ---
